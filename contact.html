@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Diwash Bhusal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--  NAVBAR  -->
+<header class="navbar">
+  <a href="index.html" class="logo">Diwash Bhusal<span class="dot">.</span></a>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Work</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">☀️</button>
+</header>
+
+<!--  PAGE CONTENT  -->
+<main class="page">
+
+  <section class="page-intro">
+    <p class="tagline">Get in touch</p>
+    <h1>Contact <span class="accent">Me</span></h1>
+  </section>
+
+  <!-- CONTACT / FEEDBACK FORM -->
+  <section class="block">
+    <h2>Send Me a Message</h2>
+    <form id="contact-form" class="form" novalidate>
+
+      <div class="form-group">
+        <label for="c-name">Name</label>
+        <input type="text" id="c-name" name="name" placeholder="Your name">
+        <span class="error-msg" id="c-name-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="c-email">Email</label>
+        <input type="email" id="c-email" name="email" placeholder="you@example.com">
+        <span class="error-msg" id="c-email-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="c-message">Message</label>
+        <textarea id="c-message" name="message" rows="5" placeholder="What would you like to say?"></textarea>
+        <span class="error-msg" id="c-message-error"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p id="contact-success" class="form-success"></p>
+    </form>
+  </section>
+
+  <!-- REGISTRATION FORM -->
+  <section class="block">
+    <h2>Register for Updates</h2>
+    <form id="register-form" class="form" novalidate>
+
+      <div class="form-group">
+        <label for="r-name">Full Name</label>
+        <input type="text" id="r-name" name="fullname" placeholder="Your full name">
+        <span class="error-msg" id="r-name-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="r-email">Email</label>
+        <input type="email" id="r-email" name="email" placeholder="you@example.com">
+        <span class="error-msg" id="r-email-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="r-password">Password</label>
+        <input type="password" id="r-password" name="password" placeholder="At least 6 characters">
+        <span class="error-msg" id="r-password-error"></span>
+      </div>
+
+      <button type="submit" class="btn btn-outline">Register</button>
+      <p id="register-success" class="form-success"></p>
+    </form>
+  </section>
+
+  <!-- MAP -->
+  <section class="block">
+    <h2>Location</h2>
+    <div class="map-wrapper">
+      <iframe
+        src="https://www.google.com/maps?q=Apex%20College%20Kathmandu&output=embed"
+        width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+</main>
+
+<!-- footer -->
+<footer>
+  <div class="footer-socials">
+    <a href="https://github.com/bhusaldiwash" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/diwash-bhusal-476103374" target="_blank">LinkedIn</a>
+    <a href="https://www.instagram.com/diwash_bhusal/" target="_blank">Instagram</a>
+  </div>
+  <p>&copy; 2026 Diwash Bhusal. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

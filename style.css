@@ -19,7 +19,8 @@ html[data-theme="dark"] {
   --surface: #16263B;
 }
 
-/* set upping the overall home page with features which are not changing */
+/* set upping the overall home page with features which are not changing
+across different pages like nav */
 * {
   box-sizing: border-box;
 }
@@ -95,7 +96,7 @@ a {
 }
 
 /* hero section occuping main space of home page
-for  centere of attraction */
+for centere of attraction */
 .hero {
   display: flex;
   align-items: center;
@@ -241,6 +242,8 @@ About page
   font-size: 24px;
   margin-bottom: 18px;
 }
+
+/* the page and block stylng are used across other pages */
 
 .bio {
   margin-bottom: 40px;
@@ -392,6 +395,74 @@ About page
   display: inline-block;
   padding: 8px 18px;
   font-size: 14px;
+}
+
+/* Contact page: forms */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 480px;
+}
+ 
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+ 
+.form-group label {
+  font-weight: 500;
+  font-size: 14px;
+}
+ 
+.form-group input,
+.form-group textarea {
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+}
+ 
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+ 
+.form-group.invalid input,
+.form-group.invalid textarea {
+  border-color: #D64545;
+}
+ 
+.error-msg {
+  color: #D64545;
+  font-size: 13px;
+  min-height: 16px;
+}
+ 
+.form button {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+ 
+.form-success {
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 14px;
+  min-height: 20px;
+}
+ 
+/* Contact page: map */
+.map-wrapper {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 /*  trying to add some responsiveness as much i know
